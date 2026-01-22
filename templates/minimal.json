@@ -1,0 +1,6 @@
+{
+  "name": "minimal",
+  "description": "Minimal setup for Kimesh",
+  "defaultDir": "kimesh-app",
+  "tar": "https://codeload.github.com/kimeshjs/starter/tar.gz/refs/heads/minimal"
+}
