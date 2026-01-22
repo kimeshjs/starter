@@ -1,0 +1,1 @@
+This is a placeholder branch to avoid cloning `main` by mistake.
