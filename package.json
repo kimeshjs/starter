@@ -1,0 +1,15 @@
+{
+  "name": "kimesh-app",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "km build",
+    "dev": "km dev",
+    "postinstall": "km prepare"
+  },
+  "dependencies": {
+    "kimesh": "^0.2.3",
+    "vue": "^3.5.27",
+    "vue-router": "^4.6.4"
+  }
+}

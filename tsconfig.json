@@ -1,0 +1,16 @@
+{
+  // This file extends the auto-generated TypeScript configuration.
+  // Alias paths are automatically configured from your kimesh.config.ts.
+  "extends": "./.kimesh/tsconfig.json",
+  "compilerOptions": {
+    // You can override compiler options here
+  },
+  "include": [
+    "src/**/*",
+    ".kimesh/**/*",
+    "kimesh.config.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
