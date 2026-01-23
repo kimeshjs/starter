@@ -1,5 +1,3 @@
-import { defineKmConfig } from '@kimesh/kit';
-
 export default defineKmConfig({
   name: 'kimesh-app',
   app: {
